@@ -1,4 +1,4 @@
-<img width="402" height="85" alt="image" src="https://github.com/user-attachments/assets/4d3eca40-0d5a-4179-b750-139a4315866a" /># Hey! 👋, I'm Chamali L Liyanage.
+Hey! 👋, I'm Chamali L Liyanage.
 
 ### Software Engineering Graduate | Tech Entrepreneur | Founder & CEO at LIYANOVATE | Microsoft Student Ambassador | Karate Coach | YouTuber
 <p align="left">
