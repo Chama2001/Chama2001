@@ -1,5 +1,4 @@
-###Hey! 👋, I'm Chamali L Liyanage
-### Software Engineering Graduate | Tech Entrepreneur | Founder & CEO at LIYANOVATE | Microsoft Student Ambassador | Karate Coach 
+### Hey! 👋, I'm Chamali L Liyanage
 
 ### Software Engineering Graduate | Tech Entrepreneur | Founder & CEO at LIYANOVATE | Microsoft Student Ambassador | Karate Coach 
 <p align="left">
