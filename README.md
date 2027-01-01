@@ -11,7 +11,7 @@
   <img src="Untitled design.png" alt="Chamali Liyanage" width="100%" />
 </p>
 
-I'm a **Software Engineering Graduate** holding a BEng (Hons) with First Class Honours, and a **Tech Entrepreneur** specializing in artificial intelligence, hybrid intelligence, and modern web applications. My journey in technology is driven by a passion for continuous innovation, scalable coding architectures, and empowering the next generation of creators.
+I'm a **Software Engineering** Graduate holding a BEng (Hons) with First Class Honors, currently pursuing an MSc in **Artificial Intelligence** at SLIIT City Uni, and a Tech Entrepreneur specializing in artificial intelligence, hybrid intelligence, and modern web applications. My journey in technology is driven by a passion for continuous innovation, scalable coding architectures, and empowering the next generation of creators.
 
 As the **Founder and CEO of LIYANOVATE**, I bridge the gap between complex digital tech and practical business automation. My engineering expertise spans across **Deep Learning integrations (EfficientNetB0)**, **Generative AI systems utilizing the Gemini API**, and high-performance web ecosystems. I work extensively with **Next.js, Python, Flask, JavaScript, and MySQL** to architect intelligent, enterprise-grade digital platforms.
 
